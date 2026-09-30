@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>&#x10C45;&#x10C07;&#x10C3C;&#x10C1C; - TÜRK Gizlilik Politikası</title>
+<meta name="description" content="TÜRK uygulamasının gizlilik politikası: hesap yok, reklam ve takip yok; tercihler yalnızca cihazda saklanır.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+Old+Turkic&family=Work+Sans:wght@400;500;600&display=swap">
+<style>
+  :root {
+    --bg: #fffdfb;
+    --paper: #ffffff;
+    --text: #231a17;
+    --text-muted: #5e524d;
+    --text-faint: #8a7e79;
+    --accent: #ae1930;
+    --accent-soft: #f7e6e8;
+    --divider: #eadfdb;
+    --focus: #ae1930;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #1a1414;
+      --paper: #221a1a;
+      --text: #f2e9e6;
+      --text-muted: #bcaea9;
+      --text-faint: #867a76;
+      --accent: #ef6f80;
+      --accent-soft: #3a2226;
+      --divider: #3a2f2d;
+      --focus: #ef6f80;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #1a1414;
+    --paper: #221a1a;
+    --text: #f2e9e6;
+    --text-muted: #bcaea9;
+    --text-faint: #867a76;
+    --accent: #ef6f80;
+    --accent-soft: #3a2226;
+    --divider: #3a2f2d;
+    --focus: #ef6f80;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Work Sans", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent); text-decoration-thickness: 1.5px; text-underline-offset: 2px; }
+  a:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 3px; }
+
+  .page { max-width: 760px; margin: 0 auto; padding: 56px 24px 96px; }
+
+  header.doc-head { padding-bottom: 32px; margin-bottom: 40px; border-bottom: 1px solid var(--divider); }
+
+  .mark { display: flex; align-items: center; gap: 10px; margin-bottom: 28px; }
+  .mark svg { flex: none; }
+  .runes { font-family: "Noto Sans Old Turkic", serif; font-weight: 400; }
+  .mark span {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 700;
+    font-size: 22px;
+    letter-spacing: -0.01em;
+    color: var(--text);
+  }
+
+  .eyebrow {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 10px;
+  }
+
+  h1 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(34px, 5vw, 46px);
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+    margin: 0 0 14px;
+  }
+
+  .meta { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 14px; color: var(--text-muted); }
+  .meta strong { color: var(--text); font-weight: 600; overflow-wrap: anywhere; }
+
+  .lede { font-size: 17px; color: var(--text-muted); max-width: 62ch; margin: 18px 0 0; }
+
+  .summary {
+    background: var(--accent-soft);
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin-bottom: 40px;
+  }
+  .summary p { margin: 0; font-weight: 500; }
+
+  nav.toc {
+    background: var(--paper);
+    border: 1px solid var(--divider);
+    border-radius: 12px;
+    padding: 20px 22px;
+    margin-bottom: 48px;
+  }
+  nav.toc p {
+    margin: 0 0 12px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-faint);
+  }
+  nav.toc ol { margin: 0; padding: 0; list-style: none; columns: 2; column-gap: 24px; }
+  nav.toc li { break-inside: avoid; margin-bottom: 8px; }
+  nav.toc a { color: var(--text); font-size: 14.5px; font-weight: 500; text-decoration: none; }
+  nav.toc a:hover { color: var(--accent); text-decoration: underline; }
+  nav.toc .n { color: var(--text-faint); font-variant-numeric: tabular-nums; margin-right: 8px; }
+
+  section.clause { padding: 34px 0; border-bottom: 1px solid var(--divider); scroll-margin-top: 20px; }
+  section.clause:last-of-type { border-bottom: none; }
+
+  .clause-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 14px; }
+  .clause-num {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: var(--accent);
+    flex: none;
+    font-variant-numeric: tabular-nums;
+  }
+
+  h2 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 600;
+    font-size: 26px;
+    line-height: 1.2;
+    margin: 0;
+  }
+
+  .clause p { margin: 0 0 12px; max-width: 66ch; }
+  .clause p:last-child { margin-bottom: 0; }
+  .clause p.muted { color: var(--text-muted); font-size: 15px; }
+
+  .clause ul { margin: 12px 0; padding-left: 0; list-style: none; max-width: 64ch; }
+  .clause li { position: relative; padding-left: 20px; margin-bottom: 9px; }
+  .clause li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 10px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+    opacity: 0.6;
+  }
+
+  .data-table {
+    margin-top: 16px;
+    border: 1px solid var(--divider);
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--paper);
+  }
+  .data-row {
+    display: grid;
+    grid-template-columns: 1fr 1.6fr;
+    gap: 4px 16px;
+    padding: 13px 16px;
+    border-bottom: 1px solid var(--divider);
+  }
+  .data-row:last-child { border-bottom: none; }
+  .data-row .k { font-weight: 600; font-size: 14px; }
+  .data-row .v { font-size: 14px; color: var(--text-muted); }
+
+  .contact-card {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 32px;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--paper);
+    border: 1px solid var(--divider);
+    border-radius: 12px;
+    padding: 22px 24px;
+    margin-top: 14px;
+  }
+  .contact-card .label { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-faint); margin-bottom: 4px; }
+  .contact-card .value { font-family: "Cormorant Garamond", Georgia, serif; font-size: 21px; font-weight: 600; overflow-wrap: anywhere; }
+  .contact-card a.value { text-decoration: none; }
+
+  footer.doc-foot {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--divider);
+    font-size: 13px;
+    color: var(--text-faint);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  @media (max-width: 560px) {
+    .page { padding: 40px 16px 72px; }
+    nav.toc ol { columns: 1; }
+    .data-row { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+  <header class="doc-head">
+    <div class="mark">
+      <svg width="30" height="30" viewBox="0 0 30 30" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="30" height="30" rx="7" fill="#ae1930"/>
+        <circle cx="14.23" cy="15" r="10.23" fill="#fffdfb"/>
+        <circle cx="16.28" cy="15" r="8.19" fill="#ae1930"/>
+        <polygon points="19.86,15.0 21.98,14.31 21.98,12.08 23.29,13.88 25.41,13.2 24.1,15.0 25.41,16.8 23.29,16.12 21.98,17.92 21.98,15.69" fill="#fffdfb"/>
+      </svg>
+      <span><span class="runes">&#x10C45;&#x10C07;&#x10C3C;&#x10C1C;</span> - TÜRK</span>
+    </div>
+    <p class="eyebrow">Yasal Belge</p>
+    <h1>Gizlilik Politikası</h1>
+    <div class="meta">
+      <span>Yürürlük tarihi: <strong>28 Eylül 2026</strong></span>
+      <span>Geliştirici: <strong>Batuhan Gören</strong></span>
+      <span>Paket kimliği: <strong>com.batuhangoren.turk</strong></span>
+    </div>
+    <p class="lede">Bu politika, <span class="runes">&#x10C45;&#x10C07;&#x10C3C;&#x10C1C;</span> - TÜRK mobil uygulamasının hangi verileri neden işlediğini, nerede sakladığını ve kiminle paylaştığını (paylaşmadığını) açıkça anlatır.</p>
+  </header>
+
+  <div class="summary">
+    <p>Kısaca: TÜRK'te hesap, reklam, analitik ya da takip yok. Konumunuz okunmaz. Tercihleriniz yalnızca kendi cihazınızda saklanır ve hiçbir sunucumuza gönderilmez; zaten bir sunucumuz yok.</p>
+  </div>
+
+  <nav class="toc" aria-label="İçindekiler">
+    <p>Bu Sayfada</p>
+    <ol>
+      <li><a href="#giris"><span class="n">01</span>Giriş</a></li>
+      <li><a href="#topladigimiz-veriler"><span class="n">02</span>Topladığımız Veriler</a></li>
+      <li><a href="#cihazda-saklanan"><span class="n">03</span>Cihazınızda Saklananlar</a></li>
+      <li><a href="#internet"><span class="n">04</span>İnternet Bağlantıları</a></li>
+      <li><a href="#izinler"><span class="n">05</span>İzinler</a></li>
+      <li><a href="#bildirimler"><span class="n">06</span>Bildirimler</a></li>
+      <li><a href="#paylasim"><span class="n">07</span>Veri Paylaşımı ve Satışı</a></li>
+      <li><a href="#guvenlik"><span class="n">08</span>Güvenlik ve Saklama Süresi</a></li>
+      <li><a href="#cocuklar"><span class="n">09</span>Çocukların Gizliliği</a></li>
+      <li><a href="#haklariniz"><span class="n">10</span>Haklarınız</a></li>
+      <li><a href="#degisiklikler"><span class="n">11</span>Politikada Değişiklikler</a></li>
+      <li><a href="#iletisim"><span class="n">12</span>İletişim</a></li>
+    </ol>
+  </nav>
+
+  <section class="clause" id="giris">
+    <div class="clause-head"><span class="clause-num">01</span><h2>Giriş</h2></div>
+    <p>TÜRK; Türk dünyasına ait sözler, önemli günler takvimi, duvar kâğıtları, dünya saati ve hava durumu, müzik önerileri ve Göktürk harfleriyle yazım sunan bir mobil uygulamadır. Uygulamada kullanıcı hesabı yoktur ve kişisel veri tutan bir sunucu bulunmaz. Bu belge, uygulamanın cihazınızdaki ve internet üzerindeki veri akışını açıklar.</p>
+  </section>
+
+  <section class="clause" id="topladigimiz-veriler">
+    <div class="clause-head"><span class="clause-num">02</span><h2>Topladığımız Veriler</h2></div>
+    <p><strong>Hiçbiri.</strong> Uygulama ad, e-posta, telefon numarası, konum, kişi listesi, fotoğraf, cihaz kimliği veya kullanım istatistiği toplamaz. Uygulamada reklam SDK'sı, analitik ya da hata raporlama servisi yoktur.</p>
+    <p class="muted">Hava durumu ekranı sizin konumunuzu kullanmaz: uygulamada kayıtlı sabit şehirlerin (Ankara, Bakü, Astana, Bişkek, Taşkent, Aşkabat) koordinatlarıyla çalışır.</p>
+  </section>
+
+  <section class="clause" id="cihazda-saklanan">
+    <div class="clause-head"><span class="clause-num">03</span><h2>Cihazınızda Saklananlar</h2></div>
+    <p>Aşağıdaki tercihler yalnızca kendi cihazınızda, uygulamanın korumalı depolama alanında tutulur ve hiçbir yere gönderilmez:</p>
+    <ul>
+      <li>Tema, içerik dili ve Göktürk yazısı tercihi</li>
+      <li>Bildirim tercihleri (söz saatleri, önemli günler, anma günleri)</li>
+      <li>Kaydettiğiniz duvar kâğıtları ve sözler</li>
+    </ul>
+    <p>Duvar kâğıdını "İndir" ile kaydettiğinizde dosya, Android'in dosya seçicisinde sizin seçtiğiniz konuma yazılır. "Arka plan yap" dediğinizde görsel ekranınıza göre kırpılıp doğrudan Android'e verilir; ayrı bir dosya oluşturulmaz.</p>
+    <p class="muted">Cihazınızda Android'in otomatik yedekleme özelliği açıksa, işletim sistemi bu tercihleri Google hesabınızın cihaz yedeğine dahil edebilir. Bu yedek Google tarafından yönetilir; bizim erişimimiz yoktur.</p>
+  </section>
+
+  <section class="clause" id="internet">
+    <div class="clause-head"><span class="clause-num">04</span><h2>İnternet Bağlantıları</h2></div>
+    <p>Uygulamanın kendiliğinden yaptığı tek internet isteği hava durumu içindir. Her internet isteğinde olduğu gibi IP adresiniz karşı sunucuya ulaşır; ad, e-posta veya cihaz kimliği gönderilmez.</p>
+    <div class="data-table">
+      <div class="data-row">
+        <div class="k">Open-Meteo</div>
+        <div class="v">Saat &amp; Hava Durumu ekranı açıldığında, listedeki sabit şehirlerin enlem/boylamı gönderilir ve anlık sıcaklık alınır. Kişisel veri içermez. <a href="https://open-meteo.com/en/terms">Open-Meteo koşulları</a></div>
+      </div>
+    </div>
+    <p style="margin-top:14px;">Yalnızca siz dokunduğunuzda açılan bağlantılar:</p>
+    <ul>
+      <li><strong>Müzik → Dinle:</strong> sanatçı ve eser adıyla bir YouTube araması açar.</li>
+      <li><strong>Duvar kâğıdı kaynağı ve lisansı:</strong> görselin Wikimedia Commons sayfasını veya lisans metnini açar.</li>
+      <li><strong>Söz kaynağı:</strong> sözün alındığı kurumsal ya da akademik sayfayı açar.</li>
+    </ul>
+    <p>Bu bağlantılar tarayıcınızda veya ilgili uygulamada açılır; oradan sonra o sitenin gizlilik politikası geçerlidir.</p>
+  </section>
+
+  <section class="clause" id="izinler">
+    <div class="clause-head"><span class="clause-num">05</span><h2>İzinler</h2></div>
+    <div class="data-table">
+      <div class="data-row">
+        <div class="k">Bildirim</div>
+        <div class="v">Günün sözü ve önemli gün hatırlatmaları için. Android 13 ve üstünde uygulama ilk açıldığında bir kez sorulur; reddederseniz Ayarlar ekranından yeniden isteyebilirsiniz.</div>
+      </div>
+      <div class="data-row">
+        <div class="k">Açılışta çalıştırma</div>
+        <div class="v">Telefon yeniden başladığında planlı hatırlatmaların kaybolmaması için.</div>
+      </div>
+      <div class="data-row">
+        <div class="k">Duvar kâğıdı ayarlama</div>
+        <div class="v">Yalnızca "Arka plan yap" düğmesine bastığınızda kullanılır.</div>
+      </div>
+      <div class="data-row">
+        <div class="k">İnternet</div>
+        <div class="v">Hava durumu ve dokunduğunuz bağlantılar için.</div>
+      </div>
+    </div>
+    <p class="muted" style="margin-top:14px;">Uygulama konum, kamera, mikrofon, kişiler veya fotoğraf galerisi izni istemez.</p>
+  </section>
+
+  <section class="clause" id="bildirimler">
+    <div class="clause-head"><span class="clause-num">06</span><h2>Bildirimler</h2></div>
+    <p>Bütün bildirimler cihaz üzerinde, yerel olarak planlanır; bildirim göndermek için hiçbir sunucu kullanılmaz. Her bildirim türünü uygulamanın Ayarlar ekranından ayrı ayrı kapatabilir, bildirim iznini istediğiniz an Android ayarlarından geri alabilirsiniz.</p>
+  </section>
+
+  <section class="clause" id="paylasim">
+    <div class="clause-head"><span class="clause-num">07</span><h2>Veri Paylaşımı ve Satışı</h2></div>
+    <p><strong>Verileriniz satılmaz, reklam amacıyla paylaşılmaz ve profil oluşturmak için kullanılmaz.</strong> Toplanan bir veri olmadığı için üçüncü taraflara aktarılan bir veri de yoktur.</p>
+  </section>
+
+  <section class="clause" id="guvenlik">
+    <div class="clause-head"><span class="clause-num">08</span><h2>Güvenlik ve Saklama Süresi</h2></div>
+    <p>Tercihleriniz, işletim sisteminin diğer uygulamalardan ayırdığı korumalı depolama alanında durur ve siz uygulamanın verilerini silene ya da uygulamayı kaldırana kadar cihazınızda kalır. Merkezi bir veritabanımız olmadığı için sunucu tarafında sızıntı riski taşıyan bir kayıt yoktur. Hava durumu isteği HTTPS ile şifreli gönderilir.</p>
+  </section>
+
+  <section class="clause" id="cocuklar">
+    <div class="clause-head"><span class="clause-num">09</span><h2>Çocukların Gizliliği</h2></div>
+    <p>TÜRK genel izleyici kitlesine yöneliktir ve hiç kimseden, dolayısıyla 13 yaş altı çocuklardan da kişisel veri toplamaz. Uygulamada hesap oluşturma, mesajlaşma veya kullanıcıların içerik paylaştığı bir alan yoktur.</p>
+  </section>
+
+  <section class="clause" id="haklariniz">
+    <div class="clause-head"><span class="clause-num">10</span><h2>Haklarınız</h2></div>
+    <p>Bildirim tercihlerinizi uygulamanın Ayarlar ekranından, izinleri Android ayarlarından istediğiniz zaman değiştirebilirsiniz. Cihazda tutulan tüm tercihleri Android Ayarlar → Uygulamalar → TÜRK → Depolama → "Verileri temizle" ile veya uygulamayı kaldırarak kalıcı olarak silebilirsiniz. Sunucumuzda sizinle ilgili veri olmadığı için ayrıca bir silme talebi gerekmez; yine de sorularınızı aşağıdaki adrese yazabilirsiniz.</p>
+  </section>
+
+  <section class="clause" id="degisiklikler">
+    <div class="clause-head"><span class="clause-num">11</span><h2>Politikada Değişiklikler</h2></div>
+    <p>Uygulamaya veri işleyen yeni bir özellik eklenirse bu politika güncellenir ve sayfadaki "Yürürlük tarihi" değişir. Önemli değişiklikler uygulama güncellemesinin notlarında da belirtilir.</p>
+  </section>
+
+  <section class="clause" id="iletisim">
+    <div class="clause-head"><span class="clause-num">12</span><h2>İletişim</h2></div>
+    <p>Bu politika veya uygulama hakkında sorularınız için:</p>
+    <div class="contact-card">
+      <div>
+        <div class="label">E-posta</div>
+        <a class="value" href="mailto:gorenbatuhan@gmail.com">gorenbatuhan@gmail.com</a>
+      </div>
+      <div>
+        <div class="label">Geliştirici</div>
+        <div class="value">Batuhan Gören</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="doc-foot">
+    <span>© 2026 Batuhan Gören · <span class="runes">&#x10C45;&#x10C07;&#x10C3C;&#x10C1C;</span> - TÜRK</span>
+    <span>com.batuhangoren.turk</span>
+  </footer>
+</div>
+
+</body>
+</html>
