@@ -236,7 +236,7 @@
     <p class="eyebrow">Yasal Belge</p>
     <h1>Gizlilik Politikası</h1>
     <div class="meta">
-      <span>Yürürlük tarihi: <strong>28 Eylül 2026</strong></span>
+      <span>Yürürlük tarihi: <strong>26 Aralık 2026</strong></span>
       <span>Geliştirici: <strong>Batuhan Gören</strong></span>
       <span>Paket kimliği: <strong>com.batuhangoren.turk</strong></span>
     </div>
@@ -244,7 +244,7 @@
   </header>
 
   <div class="summary">
-    <p>Kısaca: TÜRK'te hesap, reklam, analitik ya da takip yok. Konumunuz okunmaz. Tercihleriniz yalnızca kendi cihazınızda saklanır ve hiçbir sunucumuza gönderilmez; zaten bir sunucumuz yok.</p>
+    <p>Kısaca: TÜRK'te hesap, reklam, analitik ya da takip yok. Konumunuz okunmaz. Tercihleriniz yalnızca kendi cihazınızda saklanır ve hiçbir sunucuya gönderilmez. Tek sunucumuz duvar kâğıdı dosyalarını dağıtır, sizinle ilgili bir kayıt tutmaz.</p>
   </div>
 
   <nav class="toc" aria-label="İçindekiler">
@@ -267,7 +267,7 @@
 
   <section class="clause" id="giris">
     <div class="clause-head"><span class="clause-num">01</span><h2>Giriş</h2></div>
-    <p>TÜRK; Türk dünyasına ait sözler, önemli günler takvimi, duvar kâğıtları, dünya saati ve hava durumu, müzik önerileri ve Göktürk harfleriyle yazım sunan bir mobil uygulamadır. Uygulamada kullanıcı hesabı yoktur ve kişisel veri tutan bir sunucu bulunmaz. Bu belge, uygulamanın cihazınızdaki ve internet üzerindeki veri akışını açıklar.</p>
+    <p>TÜRK; Türk dünyasına ait sözler, önemli günler takvimi, duvar kâğıtları, dünya saati ve hava durumu, müzik önerileri, Göktürk harfleriyle yazım ve çevrimdışı oynanan bir oyun (Atlı Okçu) sunan bir mobil uygulamadır. Uygulamada kullanıcı hesabı yoktur ve kişisel veri tutan bir sunucu bulunmaz. Bu belge, uygulamanın cihazınızdaki ve internet üzerindeki veri akışını açıklar.</p>
   </section>
 
   <section class="clause" id="topladigimiz-veriler">
@@ -283,18 +283,23 @@
       <li>Tema, içerik dili ve Göktürk yazısı tercihi</li>
       <li>Bildirim tercihleri (söz saatleri, önemli günler, anma günleri)</li>
       <li>Kaydettiğiniz duvar kâğıtları ve sözler</li>
+      <li>Atlı Okçu oyunundaki ilerlemeniz (açılan bölümler, akçe, güçlendirmeler ve rekorlar)</li>
     </ul>
-    <p>Duvar kâğıdını "İndir" ile kaydettiğinizde dosya, Android'in dosya seçicisinde sizin seçtiğiniz konuma yazılır. "Arka plan yap" dediğinizde görsel ekranınıza göre kırpılıp doğrudan Android'e verilir; ayrı bir dosya oluşturulmaz.</p>
-    <p class="muted">Cihazınızda Android'in otomatik yedekleme özelliği açıksa, işletim sistemi bu tercihleri Google hesabınızın cihaz yedeğine dahil edebilir. Bu yedek Google tarafından yönetilir; bizim erişimimiz yoktur.</p>
+    <p>Duvar kâğıdını "İndir" ile kaydettiğinizde dosya, Android'in dosya seçicisinde sizin seçtiğiniz konuma yazılır. "Arka plan yap" dediğinizde görsel ekranınıza göre kırpılıp doğrudan Android'e verilir; ayrı bir dosya oluşturulmaz. iOS'ta "İndir" görseli Fotoğraflar uygulamasına ekler; iOS uygulamaların duvar kâğıdını değiştirmesine izin vermediği için "Arka plan yap" düğmesi yoktur.</p>
+    <p class="muted">Cihazınızda Android'in otomatik yedekleme özelliği açıksa, işletim sistemi bu tercihleri Google hesabınızın cihaz yedeğine dahil edebilir. iOS'ta aynısını iCloud yedeği yapabilir. Bu yedekler Google ve Apple tarafından yönetilir; bizim erişimimiz yoktur.</p>
   </section>
 
   <section class="clause" id="internet">
     <div class="clause-head"><span class="clause-num">04</span><h2>İnternet Bağlantıları</h2></div>
-    <p>Uygulamanın kendiliğinden yaptığı tek internet isteği hava durumu içindir. Her internet isteğinde olduğu gibi IP adresiniz karşı sunucuya ulaşır; ad, e-posta veya cihaz kimliği gönderilmez.</p>
+    <p>Uygulamanın kendiliğinden yaptığı internet istekleri yalnızca hava durumu ve duvar kâğıdı görselleri içindir. Her internet isteğinde olduğu gibi IP adresiniz karşı sunucuya ulaşır; ad, e-posta veya cihaz kimliği gönderilmez.</p>
     <div class="data-table">
       <div class="data-row">
         <div class="k">Open-Meteo</div>
         <div class="v">Saat &amp; Hava Durumu ekranı açıldığında, listedeki sabit şehirlerin enlem/boylamı gönderilir ve anlık sıcaklık alınır. Kişisel veri içermez. <a href="https://open-meteo.com/en/terms">Open-Meteo koşulları</a></div>
+      </div>
+      <div class="data-row">
+        <div class="k">Duvar kâğıtları</div>
+        <div class="v">Duvar kâğıdı görselleri, uygulamayı küçük tutmak için uygulamanın içinde değil <code>cdn.batuhangoren.com</code> adresinde (Cloudflare) durur; anasayfadaki öne çıkan görseller ve galeride açtıklarınız ekrana geldiğinde indirilir. İstek yalnızca görselin dosya adını içerir. Bir kez açılan görsel cihazınızda önbellekte tutulur ve internet olmadan da görünür. <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare gizlilik politikası</a></div>
       </div>
     </div>
     <p style="margin-top:14px;">Yalnızca siz dokunduğunuzda açılan bağlantılar:</p>
@@ -311,7 +316,7 @@
     <div class="data-table">
       <div class="data-row">
         <div class="k">Bildirim</div>
-        <div class="v">Günün sözü ve önemli gün hatırlatmaları için. Android 13 ve üstünde uygulama ilk açıldığında bir kez sorulur; reddederseniz Ayarlar ekranından yeniden isteyebilirsiniz.</div>
+        <div class="v">Günün sözü ve önemli gün hatırlatmaları için. Android 13 ve üstünde ve iOS'ta, uygulama ilk açıldığında bir kez sorulur. Reddederseniz sonradan uygulamanın Ayarlar ekranından ya da telefonunuzun bildirim ayarlarından açabilirsiniz.</div>
       </div>
       <div class="data-row">
         <div class="k">Açılışta çalıştırma</div>
@@ -319,19 +324,23 @@
       </div>
       <div class="data-row">
         <div class="k">Duvar kâğıdı ayarlama</div>
-        <div class="v">Yalnızca "Arka plan yap" düğmesine bastığınızda kullanılır.</div>
+        <div class="v">Yalnızca "Arka plan yap" düğmesine bastığınızda kullanılır (Android).</div>
+      </div>
+      <div class="data-row">
+        <div class="k">Fotoğraflar'a ekleme</div>
+        <div class="v">Yalnızca iOS'ta, "İndir" dediğinizde görseli Fotoğraflar'a kaydetmek için sorulur. Bu izin yalnızca ekleme yapar; uygulama fotoğraflarınızı göremez.</div>
       </div>
       <div class="data-row">
         <div class="k">İnternet</div>
-        <div class="v">Hava durumu ve dokunduğunuz bağlantılar için.</div>
+        <div class="v">Hava durumu, duvar kâğıdı görselleri ve dokunduğunuz bağlantılar için.</div>
       </div>
     </div>
-    <p class="muted" style="margin-top:14px;">Uygulama konum, kamera, mikrofon, kişiler veya fotoğraf galerisi izni istemez.</p>
+    <p class="muted" style="margin-top:14px;">Uygulama konum, kamera, mikrofon, kişiler izni ya da fotoğraf galerinizi okuma izni istemez.</p>
   </section>
 
   <section class="clause" id="bildirimler">
     <div class="clause-head"><span class="clause-num">06</span><h2>Bildirimler</h2></div>
-    <p>Bütün bildirimler cihaz üzerinde, yerel olarak planlanır; bildirim göndermek için hiçbir sunucu kullanılmaz. Her bildirim türünü uygulamanın Ayarlar ekranından ayrı ayrı kapatabilir, bildirim iznini istediğiniz an Android ayarlarından geri alabilirsiniz.</p>
+    <p>Bütün bildirimler cihaz üzerinde, yerel olarak planlanır; bildirim göndermek için hiçbir sunucu kullanılmaz. Her bildirim türünü uygulamanın Ayarlar ekranından ayrı ayrı kapatabilir, bildirim iznini istediğiniz an Android ya da iOS ayarlarından geri alabilirsiniz.</p>
   </section>
 
   <section class="clause" id="paylasim">
@@ -341,7 +350,7 @@
 
   <section class="clause" id="guvenlik">
     <div class="clause-head"><span class="clause-num">08</span><h2>Güvenlik ve Saklama Süresi</h2></div>
-    <p>Tercihleriniz, işletim sisteminin diğer uygulamalardan ayırdığı korumalı depolama alanında durur ve siz uygulamanın verilerini silene ya da uygulamayı kaldırana kadar cihazınızda kalır. Merkezi bir veritabanımız olmadığı için sunucu tarafında sızıntı riski taşıyan bir kayıt yoktur. Hava durumu isteği HTTPS ile şifreli gönderilir.</p>
+    <p>Tercihleriniz, işletim sisteminin diğer uygulamalardan ayırdığı korumalı depolama alanında durur ve siz uygulamanın verilerini silene ya da uygulamayı kaldırana kadar cihazınızda kalır. Merkezi bir veritabanımız olmadığı için sunucu tarafında sızıntı riski taşıyan bir kayıt yoktur. Hava durumu ve duvar kâğıdı istekleri HTTPS ile şifreli gönderilir.</p>
   </section>
 
   <section class="clause" id="cocuklar">
@@ -351,7 +360,7 @@
 
   <section class="clause" id="haklariniz">
     <div class="clause-head"><span class="clause-num">10</span><h2>Haklarınız</h2></div>
-    <p>Bildirim tercihlerinizi uygulamanın Ayarlar ekranından, izinleri Android ayarlarından istediğiniz zaman değiştirebilirsiniz. Cihazda tutulan tüm tercihleri Android Ayarlar → Uygulamalar → TÜRK → Depolama → "Verileri temizle" ile veya uygulamayı kaldırarak kalıcı olarak silebilirsiniz. Sunucumuzda sizinle ilgili veri olmadığı için ayrıca bir silme talebi gerekmez; yine de sorularınızı aşağıdaki adrese yazabilirsiniz.</p>
+    <p>Bildirim tercihlerinizi uygulamanın Ayarlar ekranından, izinleri Android ayarlarından ya da iOS'ta Ayarlar → TÜRK bölümünden istediğiniz zaman değiştirebilirsiniz. Cihazda tutulan tüm tercihleri Android Ayarlar → Uygulamalar → TÜRK → Depolama → "Verileri temizle" ile ya da (Android ve iOS'ta) uygulamayı kaldırarak kalıcı olarak silebilirsiniz. Sunucumuzda sizinle ilgili veri olmadığı için ayrıca bir silme talebi gerekmez; yine de sorularınızı aşağıdaki adrese yazabilirsiniz.</p>
   </section>
 
   <section class="clause" id="degisiklikler">
